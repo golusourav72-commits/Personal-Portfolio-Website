@@ -3,7 +3,7 @@
 A black-and-white, editorial-style personal portfolio built with **Next.js** and **Framer Motion**. It showcases my projects with a live demo frame, my AWS Student Builder Group Leader role, open-source work and community leadership.
 
 🔗 **Live site:** _add your deployed link here_
-🔗 **LinkedIn:** [sourav-6564ab382](https://linkedin.com/in/souravhptu)
+🔗 **LinkedIn:** [souravhptu](https://linkedin.com/in/souravhptu)
 🔗 **GitHub:** [@golusourav72-commits](https://github.com/golusourav72-commits)
 
 ## About
@@ -107,7 +107,7 @@ Every push to `main` redeploys automatically.
 ## Contact
 
 - GitHub: [@golusourav72-commits](https://github.com/golusourav72-commits)
-- LinkedIn: [sourav-6564ab382](https://linkedin.com/in/souravhptu)
+- LinkedIn: [souravhptu](https://linkedin.com/in/souravhptu)
 
 ## License
 
