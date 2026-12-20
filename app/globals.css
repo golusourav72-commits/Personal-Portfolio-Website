@@ -179,6 +179,18 @@ main,footer{position:relative;z-index:1}
 .socials a:hover{color:var(--text)}
 footer{display:flex;justify-content:space-between;padding:1.8rem var(--pad);border-top:1px solid var(--line);font:400 .74rem var(--mono);color:var(--dim)}
 
+/* ───── intro ───── */
+html.intro-lock,html.intro-lock body{overflow:hidden}
+.intro{position:fixed;inset:0;z-index:300;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.6rem}
+.intro-glow{position:absolute;width:min(70vw,640px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.09),transparent 65%);pointer-events:none}
+.intro-mark{position:relative;font:800 clamp(6rem,22vw,15rem)/1 var(--sans);font-stretch:125%;padding:0 .08em;
+  background:linear-gradient(180deg,#ffffff 0%,#d6d7dc 34%,#6f7178 49%,#f1f1f4 56%,#a4a6ad 78%,#8a8c93 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 10px 40px rgba(255,255,255,.08))}
+.intro-caption{position:relative;font:500 .72rem var(--mono);letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.intro-line{position:absolute;left:50%;bottom:11vh;width:min(220px,50vw);height:1px;background:rgba(255,255,255,.14);transform:translateX(-50%);overflow:hidden}
+.intro-line i{display:block;height:100%;background:var(--text);transform-origin:0 50%}
+
 /* ───── responsive ───── */
 @media(max-width:960px){
   .feature,.aws-grid,.oss,.journey{grid-template-columns:1fr}

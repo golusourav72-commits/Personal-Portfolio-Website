@@ -5,6 +5,11 @@ import {
 import { CursorGlow, ScrollProgress, Reveal, SplitText, Marquee, CountUp } from "../components/Motion";
 import Nav from "../components/Nav";
 import Showcase from "../components/Showcase";
+import Intro from "../components/Intro";
+
+// Seconds the intro plays before the hero starts revealing.
+// Change the mark (e.g. "SK") and caption in <Intro /> below.
+const T = 2.2;
 
 const Arrow = ({ s = 16 }) => (
   <svg width={s} height={s} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M7 17L17 7M8 7h9v9" /></svg>
@@ -24,6 +29,7 @@ export default function Home() {
 
   return (
     <>
+      <Intro mark="S." caption="Portfolio — 2026" duration={2.1} />
       <CursorGlow />
       <ScrollProgress />
       <Nav />
@@ -31,24 +37,24 @@ export default function Home() {
       <main id="top">
         {/* ───────── HERO ───────── */}
         <section className="hero">
-          <Reveal>
+          <Reveal delay={T}>
             <div className="pill"><b /> Open to internships &amp; collaborations</div>
           </Reveal>
 
           <SplitText
             className="mega"
             lines={["I build things", "that *ship,*", "and *lead* builders."]}
-            delay={0.15}
+            delay={T + 0.15}
           />
 
           <div className="hero-row">
-            <Reveal delay={0.5}>
+            <Reveal delay={T + 0.5}>
               <p className="lede">
                 {profile.degree} at HPTU — building full-stack products, contributing to open
                 source and leading developer communities. Aiming for {profile.goal}.
               </p>
             </Reveal>
-            <Reveal delay={0.6}>
+            <Reveal delay={T + 0.6}>
               <div className="cta">
                 <a href="#work" className="btn solid">See the work <Arrow /></a>
                 <a href={profile.resume} className="btn" download>Resume</a>
@@ -57,7 +63,7 @@ export default function Home() {
             </Reveal>
           </div>
 
-          <Reveal delay={0.7} className="stats">
+          <Reveal delay={T + 0.7} className="stats">
             {heroStats.map((s) => (
               <div key={s.label}>
                 <div className="num"><CountUp value={s.num} /></div>
