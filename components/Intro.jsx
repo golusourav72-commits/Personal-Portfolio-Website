@@ -6,7 +6,7 @@ import { AnimatePresence, motion } from "framer-motion";
 /* Full-screen intro: a chrome-style mark appears, then the curtain slides
    up and the site is revealed. It is server-rendered visible, so the page
    never flashes before the intro. */
-export default function Intro({ mark = "S.", caption = "Portfolio", duration = 2.1 }) {
+export default function Intro({ mark = "Sourav", caption = "Portfolio", duration = 2.1 }) {
   const [show, setShow] = useState(true);
 
   useEffect(() => {
