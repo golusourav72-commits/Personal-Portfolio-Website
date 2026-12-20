@@ -191,6 +191,10 @@ html.intro-lock,html.intro-lock body{overflow:hidden}
 .intro-line{position:absolute;left:50%;bottom:11vh;width:min(220px,50vw);height:1px;background:rgba(255,255,255,.14);transform:translateX(-50%);overflow:hidden}
 .intro-line i{display:block;height:100%;background:var(--text);transform-origin:0 50%}
 
+.intro-mark.name{font-size:clamp(3rem,14vw,10.5rem);white-space:nowrap}
+.intro-greet{position:relative;display:flex;align-items:center;gap:1rem;font:700 clamp(2.4rem,8vw,5.6rem)/1.1 var(--sans),'Noto Sans Devanagari',sans-serif;font-stretch:118%;letter-spacing:-.03em;color:var(--text)}
+.intro-greet i{width:.28em;height:.28em;border-radius:50%;background:#e8603c;flex-shrink:0}
+
 /* ───── responsive ───── */
 @media(max-width:960px){
   .feature,.aws-grid,.oss,.journey{grid-template-columns:1fr}

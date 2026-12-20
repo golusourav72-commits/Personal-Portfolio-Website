@@ -7,9 +7,14 @@ import Nav from "../components/Nav";
 import Showcase from "../components/Showcase";
 import Intro from "../components/Intro";
 
-// Seconds the intro plays before the hero starts revealing.
-// Change the mark (e.g. "SK") and caption in <Intro /> below.
-const T = 2.2;
+// Intro settings — edit these to change the opening animation.
+const GREETINGS = ["Hello", "नमस्ते", "Hola", "Bonjour", "Ciao"];
+const INTRO_NAME = "SOURAV";
+const INTRO_CAPTION = "Developer · AWS SBGL · Founder";
+const GREET_MS = 380; // time each greeting stays
+const NAME_MS = 1700; // time the name stays
+// Seconds before the hero starts revealing (intro length + a little overlap).
+const T = (GREETINGS.length * GREET_MS + NAME_MS) / 1000 + 0.1;
 
 const Arrow = ({ s = 16 }) => (
   <svg width={s} height={s} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M7 17L17 7M8 7h9v9" /></svg>
@@ -29,7 +34,13 @@ export default function Home() {
 
   return (
     <>
-      <Intro mark="S." caption="Portfolio — 2026" duration={2.1} />
+      <Intro
+        greetings={GREETINGS}
+        name={INTRO_NAME}
+        caption={INTRO_CAPTION}
+        greetMs={GREET_MS}
+        nameMs={NAME_MS}
+      />
       <CursorGlow />
       <ScrollProgress />
       <Nav />
