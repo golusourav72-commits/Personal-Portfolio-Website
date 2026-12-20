@@ -1,74 +1,113 @@
 # Personal Portfolio Website
 
-Designed and built a personal portfolio website from scratch using HTML, CSS, and JavaScript — no frameworks. Features responsive design, scroll animations, and a typewriter hero section.
+A black-and-white, editorial-style personal portfolio built with **Next.js** and **Framer Motion**. It showcases my projects with a live demo frame, my AWS Student Builder Group Leader role, open-source work and community leadership.
 
-🔗 **Live site:** https://golusourav72-commits.github.io/Personal-Portfolio-Website/
-🔗 **LinkedIn:** [souravhptu](https://linkedin.com/in/souravhptu)
+🔗 **Live site:** _add your deployed link here_
+🔗 **LinkedIn:** [sourav-6564ab382](https://linkedin.com/in/souravhptu)
+🔗 **GitHub:** [@golusourav72-commits](https://github.com/golusourav72-commits)
 
 ## About
 
-I'm a second-year B.Tech Computer Science & Engineering student at Himachal Pradesh Technical University (HPTU), Hamirpur. This portfolio highlights my work across DSA, full-stack development (MERN), and community leadership roles like GfG Campus Mantri .
-
-## Built With
-
-- HTML5
-- CSS3 (embedded)
-- JavaScript (Vanilla, embedded)
-- No frameworks or build tools
-- Deployed via GitHub Pages
+I'm a second-year B.Tech Computer Science & Engineering student at Himachal Pradesh Technical University (HPTU), Hamirpur (2025–2029), aiming for SDE roles at top product companies. This portfolio highlights my full-stack projects, my role as an AWS Student Builder Group Leader (SBGL), my open-source journey (ECSoC 2026 and the road to GSoC 2027), and community work such as founding CoreDevs India and serving as GfG Campus Mantri.
 
 ## Features
 
-- Fully responsive design across devices
-- Scroll animations
-- Typewriter effect in the hero section
-- Single-file architecture — everything self-contained in `index.html`
+- **Live project demo** — Signal Check shown inside a browser-style frame, with a "Try it live" button that loads the real deployed app
+- **Dedicated AWS SBGL section** with role and certification highlights
+- **Open-source roadmap** — ECSoC 2026 → GSoC 2027 → SDE internship
+- Word-by-word headline reveals, scroll animations, cursor spotlight and a tech-stack marquee
+- Numbered project list with hover-to-expand details
+- Active-section highlighting in the navigation bar
+- Fully responsive, with reduced-motion support
+- All content in one file (`lib/data.js`) for easy updates
+
+## Built With
+
+- [Next.js](https://nextjs.org/) (App Router, static export)
+- [React](https://react.dev/)
+- [Framer Motion](https://www.framer.com/motion/)
+- Plain CSS — no UI framework
+- Fonts: Archivo, Instrument Serif, Inter, JetBrains Mono
 
 ## Getting Started
 
 ### Prerequisites
 
-Just a modern web browser. No build tools required.
+- Node.js 18 or newer
+- npm
 
 ### Run Locally
 
 ```bash
 git clone https://github.com/golusourav72-commits/Personal-Portfolio-Website.git
 cd Personal-Portfolio-Website
+npm install
+npm run dev
 ```
 
-Open `index.html` directly in your browser, or serve it locally:
+Then open `http://localhost:3000`.
+
+### Build
 
 ```bash
-# Using Python
-python3 -m http.server 5500
-
-# Using VS Code Live Server extension
-# Right-click index.html → "Open with Live Server"
+npm run build
 ```
 
-Then visit `http://localhost:5500`
+This creates a static export in the `out/` folder.
+
+## Customising
+
+All text and links live in `lib/data.js`:
+
+- `profile` — name, email, social links, resume path
+- `featured` and `projects` — project details and demo links
+- `aws`, `openSource`, `roles` — leadership and community sections
+- `education` and `certifications`
+
+To add your resume, place `resume.pdf` inside the `public/` folder.
 
 ## Folder Structure
 
 ```
-├── index.html    # everything — HTML, CSS, and JS — lives here
-└── README.md
+├── app/
+│   ├── layout.jsx       # fonts and page metadata
+│   ├── page.jsx         # all sections of the page
+│   └── globals.css      # styles
+├── components/
+│   ├── Motion.jsx       # reveal, headline, marquee, cursor and counter effects
+│   ├── Nav.jsx          # floating navigation bar
+│   └── Showcase.jsx     # browser frame with live project demo
+├── lib/
+│   └── data.js          # all portfolio content
+├── public/              # static files (resume.pdf)
+├── next.config.mjs
+└── package.json
 ```
 
 ## Deployment
 
-This site is deployed using **GitHub Pages**:
+### Vercel (recommended)
 
-1. Push changes to the `main` branch
-2. Go to repo **Settings → Pages**
-3. Set source branch to `main` (root)
-4. Site auto-publishes at `https://golusourav72-commits.github.io/Personal-Portfolio-Website/`
+1. Push the repo to GitHub
+2. Import it at [vercel.com](https://vercel.com) with **Add New → Project**
+3. Keep the default settings and click **Deploy**
+
+Every push to `main` redeploys automatically.
+
+### GitHub Pages
+
+1. Build with the repo path as the base path:
+   ```bash
+   BASE_PATH=/Personal-Portfolio-Website npm run build
+   ```
+   On Windows PowerShell, run `$env:BASE_PATH="/Personal-Portfolio-Website"` first, then `npm run build`.
+2. Add an empty `.nojekyll` file inside `out/`
+3. Publish the contents of `out/` to a `gh-pages` branch and set it as the Pages source
 
 ## Contact
 
 - GitHub: [@golusourav72-commits](https://github.com/golusourav72-commits)
-- LinkedIn: [souravhptu](https://linkedin.com/in/souravhptu)
+- LinkedIn: [sourav-6564ab382](https://linkedin.com/in/souravhptu)
 
 ## License
 
