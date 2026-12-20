@@ -2,7 +2,7 @@
 
 A black-and-white, editorial-style personal portfolio built with **Next.js** and **Framer Motion**. It showcases my projects with a live demo frame, my AWS Student Builder Group Leader role, open-source work and community leadership.
 
-🔗 **Live site:** _add your deployed link here_
+🔗 **Live site:** https://sourav-portfolio-ruddy-nine.vercel.app
 🔗 **LinkedIn:** [souravhptu](https://linkedin.com/in/souravhptu)
 🔗 **GitHub:** [@golusourav72-commits](https://github.com/golusourav72-commits)
 
